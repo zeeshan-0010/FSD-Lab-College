@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operations</title>
+</head>
+<body>
+
+<h2>Arithmetic Operations Using Functions</h2>
+
+<script>
+
+    // Function for addition
+    function addition(a, b) {
+        document.write("Result = " + (a + b));
+    }
+
+    // Function for subtraction
+    function subtraction(a, b) {
+        document.write("Result = " + (a - b));
+    }
+
+    // Function for multiplication
+    function multiplication(a, b) {
+        document.write("Result = " + (a * b));
+    }
+
+    // Function for division
+    function division(a, b) {
+        if (b != 0) {
+            document.write("Result = " + (a / b));
+        }
+        else {
+            document.write("Cannot divide by zero");
+        }
+    }
+
+    // Taking input from user
+    let num1 = Number(prompt("Enter first number:"));
+    let num2 = Number(prompt("Enter second number:"));
+
+    let op = prompt("Enter operation (+, -, *, /):");
+
+    // Calling function based on operation
+    switch(op) {
+
+        case "+":
+            addition(num1, num2);
+            break;
+
+        case "-":
+            subtraction(num1, num2);
+            break;
+
+        case "*":
+            multiplication(num1, num2);
+            break;
+
+        case "/":
+            division(num1, num2);
+            break;
+
+        default:
+            document.write("Invalid Operation");
+    }
+
+</script>
+
+</body>
+</html>
