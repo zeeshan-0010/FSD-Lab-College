@@ -65,5 +65,80 @@
         }
     </script>
 
+    <script>
+        function register() {
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const contact = document.getElementById("contact").value;
+            const address = document.getElementById("address").value;
+            const department = document.getElementById("department").value;
+            const username = document.getElementById("username").value;
+
+            const genderInput = document.querySelector('input[name="gender"]:checked');
+            const gender = genderInput ? genderInput.value : "Not selected";
+
+            const hobbyInputs = document.querySelectorAll('input[type="checkbox"]:checked');
+            const hobbies = hobbyInputs.length > 0
+                ? Array.from(hobbyInputs).map(cb => cb.value).join(", ")
+                : "None";
+
+            const message =
+                "Registration Successful!\n\n" +
+                "Name: " + name + "\n" +
+                "Email: " + email + "\n" +
+                "Contact: " + contact + "\n" +
+                "Gender: " + gender + "\n" +
+                "Address: " + address + "\n" +
+                "Department: " + department + "\n" +
+                "Hobbies: " + hobbies + "\n" +
+                "Username: " + username;
+
+            alert(message);
+        }
+    </script>   
+<script>
+        function register() {
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const contact = document.getElementById("contact").value;
+            const address = document.getElementById("address").value;
+            const department = document.getElementById("department").value;
+            const username = document.getElementById("username").value;
+
+            const genderInput = document.querySelector('input[name="gender"]:checked');
+            const gender = genderInput ? genderInput.value : "Not selected";
+
+            const hobbyInputs = document.querySelectorAll('input[type="checkbox"]:checked');
+            const hobbies = hobbyInputs.length > 0
+                ? Array.from(hobbyInputs).map(cb => cb.value)
+                : [];
+
+            const details = {
+                name,
+                email,
+                contact,
+                gender,
+                address,
+                department,
+                hobbies,
+                username
+            };
+
+            const message =
+                "Registration Successful!\n\n" +
+                "Name: " + name + "\n" +
+                "Email: " + email + "\n" +
+                "Contact: " + contact + "\n" +
+                "Gender: " + gender + "\n" +
+                "Address: " + address + "\n" +
+                "Department: " + department + "\n" +
+                "Hobbies: " + (hobbies.length > 0 ? hobbies.join(", ") : "None") + "\n" +
+                "Username: " + username;
+
+            console.log("Registration Details:", details);
+            console.log(message);
+            alert(message);
+        }
+    </script>
 </body>
 </html>
