@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: row;
+    }
+    .stripe {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stripe" style="background: rgb(11, 193, 159);">
+    <button onclick="checkEvenOdd(this.parentElement)">Click 1</button>
+  </div>
+
+  <div class="stripe" style="background: white;">
+    <button onclick="checkEvenOdd(this.parentElement)">Click 2</button>
+  </div>
+
+  <div class="stripe" style="background: rgb(235, 106, 1);">
+    <button onclick="checkEvenOdd(this.parentElement)">Click 3</button>
+  </div>
+
+  <script>
+    function checkEvenOdd(stripe) {
+      let num = Number(prompt("Enter a number:"));
+
+      if (isNaN(num)) {
+        alert("Please enter a valid number!");
+      } else if (num % 2 === 0) {
+        stripe.style.background = "blue"; // Color for EVEN
+      } else {
+        stripe.style.background = "red";  // Color for ODD
+      }
+    }
+  </script>
+
+</body>
+</html>
